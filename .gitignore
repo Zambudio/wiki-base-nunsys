@@ -1,0 +1,5 @@
+lint.json
+__pycache__/
+*.pyc
+.obsidian/workspace*.json
+.obsidian/cache
